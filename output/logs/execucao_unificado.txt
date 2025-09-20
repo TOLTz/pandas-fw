@@ -1,0 +1,4 @@
+
+[20250912_182136] tempo_pyplot=0.130302s tempo_matplotlib_oo=0.110660s
+[20250912_195425] tempo_pyplot=0.167375s tempo_matplotlib_oo=0.113064s
+[20250912_201012] tempo_pyplot=0.173459s tempo_matplotlib_oo=0.116646s
